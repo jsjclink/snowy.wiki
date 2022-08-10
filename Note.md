@@ -18,3 +18,9 @@ Idea of Ending Credit
  엔딩 크레딧에 기존과 다르게 위에서 내려오는 크래딧을 고양이가 쳐서 날려버리는 아이디어
 
   지루할 수 있는 엔딩 크레딧에 상호작용이 가능한 요소를 넣음.
+
+해안선 청크 자연스럽게 구현함
+
+chunk_size : 5
+
+![image](https://user-images.githubusercontent.com/60886172/183842009-ba3449e1-93e7-4b34-95c0-39d1aa51543c.png)
