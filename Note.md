@@ -24,3 +24,10 @@ Idea of Ending Credit
 chunk_size : 5
 
 ![image](https://user-images.githubusercontent.com/60886172/183842009-ba3449e1-93e7-4b34-95c0-39d1aa51543c.png)
+
+chunk_size : 10
+
+![image](https://user-images.githubusercontent.com/60886172/183842636-f5b55aaa-498e-4e90-8198-4c019cacdb04.png)
+
+청크 커지면 안쪽까지 깎아서 해안선 청크 어색함
+
